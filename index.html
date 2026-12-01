@@ -11,6 +11,7 @@
         content="An independent reconstruction of the hundred-bird flock that flew across G.O.O.D. Music’s Untouchable homepage in 2015–16."
     />
     <title>Untouchable</title>
+    <meta name="color-scheme" content="only light" />
     <style>
         :root {
             background: #f9f9f9;
@@ -19,7 +20,7 @@
                 16px/1.45 Arial,
                 Helvetica,
                 sans-serif;
-            color-scheme: light;
+            color-scheme: only light;
         }
         * {
             box-sizing: border-box;
@@ -103,6 +104,10 @@
             background: #f9f9f9;
             padding: 9px 10px;
             font-size: 14px;
+        }
+        #bar nav button {
+            background: transparent;
+            color: #191919;
         }
         nav button:hover,
         #close:hover {
@@ -276,17 +281,11 @@
                 ><button id="close">Close</button>
             </div>
             <h1 id="heading">Untouchable</h1>
-            <!-- <p>
+            <p>
                 A hundred birds, three triangles apiece. Each turns with its
                 neighbors while a slowly rolling camera carries whole flocks
                 beyond the edge of the page.
-            </p> -->
-            <!-- <p class="small">
-                This is a reconstruction of the flying background, not a
-                recording. The original layered the single’s three-dove artwork
-                over the flock and played Pusha T’s track while you held the
-                page down. Here the sky is unobstructed and silent.
-            </p> -->
+            </p>
             <hr class="rule" />
             <fieldset>
                 <legend>Watching the flock</legend>
